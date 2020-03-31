@@ -33,14 +33,14 @@ Player can start game by click the **CAMPAIGN** button to choose the different m
 
 * This is the in-game screen of the game.
 
-![In-game Screen](https://www.pomu.com/files/game/img_mobile/14600/Battleship-War.jpg)
+![In-game Screen](https://softfamous.com/wp-content/uploads/2017/11/battleship.jpg)
 
-1. Each player first need to place all the battleships(5 battleship) onto the field in the game.
+1. Each player need to place all the battleships(5 battleship) onto the field in the game.
 2. Next, the players will take turns to select the tiles that they want to hit.
     + If the player hit the battleship, "hit the target" sound effect will be played.
     + If the player do not hit the battleship, "missed" sound effect will be played.
 3. Tile will be placed with a '**X**' mark after the player select the tile whether the player hit or do not hit the battleship. 
-4. When the battleship is destroyed by player, the image of the battleship will change to the image of destroyed battleship.
+4. When the battleship is completely destroyed by player, the image of the battleship will change immediately to the image of destroyed battleship.
 5. Players will continue to attack each other until one of the player has sunk all the opponent's battleships to win the game.
 
 
