@@ -39,9 +39,8 @@ Player can start game by click the **CAMPAIGN** button to choose the different m
 2. Next, the players will take turns to select the tiles that they want to hit.
     + If the player hit the battleship, "hit the target" sound effect will be played.
     + If the player do not hit the battleship, "missed" sound effect will be played.
-3. Tile will be placed with a '**X**' mark after the player select the tile whether the player hit or do not hit the battleship. 
-4. When the battleship is completely destroyed by player, the image of the battleship will change immediately to the image of destroyed battleship.
-5. Players will continue to attack each other until one of the player has sunk all the opponent's battleships to win the game.
+3. When the battleship is completely destroyed by player, the image of the battleship will change immediately to the image of destroyed battleship.
+4. Players will continue to attack each other until one of the player has sunk all the opponent's battleships to win the game.
 
 
 
@@ -59,4 +58,13 @@ Player can start game by click the **CAMPAIGN** button to choose the different m
 
 ![Closing Credits Screen](https://upload.wikimedia.org/wikipedia/commons/b/b0/Example_movie_end_credits.png)
 
-
+## Sound Effect
+1. Splash Screen: [Click Here](https://www.youtube.com/watch?v=SmT5fK3MZ7M)
+2. Main Menu: Click Here
+3. Button Click: [Click Here](https://www.youtube.com/watch?v=h6_8SlZZwvQ)
+4. Game BGM: Click Here
+5. Place the battleship: [Click Here](https://www.youtube.com/watch?v=90n5ZF7OKWY)
+6. Hit the target: [Click Here](https://www.youtube.com/watch?v=nnVhe8GjKqs)
+7. Missed: [Click Here](https://www.youtube.com/watch?v=8xGmFxrHe4c) 
+8. Win: [Click Here](https://www.youtube.com/watch?v=uNwomOkKefM)
+9. Lose: [Click Here](https://www.youtube.com/watch?v=s5B188EFlvE)
