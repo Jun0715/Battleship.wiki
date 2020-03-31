@@ -1,6 +1,8 @@
 ## 1. Splash Screen
 
 * This is the splash screen before the entering the game.
+  + Better illusion of response time.
+  + Improving user experience.
 
 ![Splash Screen](https://www.slotozilla.com/wp-content/uploads/sites/12001/Battleship-WMS-720x540.png)
 
@@ -8,19 +10,20 @@
 
 ## 2. Main Menu Screen
 
-1. Button that includes in the main menu page
-* CAMPAIGN - to enter the story mode of the game.
-* OPTIONS - to adjust the graphic setting, image resolution setting, sound effects, brightness etc.
-* CREDITS - to show users about the game company and information about the artists, soundtracks of the game etc.
-* QUIT - allows users to quit the game.
+* Button that includes in the main menu page
+  + **CAMPAIGN** - to enter the story mode of the game.
+  + **OPTIONS** - to adjust the image resolution setting, language, brightness etc.
+  + **CREDITS** - to show users about the game company and information about the artists, soundtracks of the game etc.
+  + **QUIT** - allows users to quit the game.
 
 ![Main Menu Screen](https://imgur.com/hl93YOd.jpg)
 
-
+Player can start game by click the CAMPAIGN button to choose the different mode of the game in the main menu screen.
 
 ## 3. Option Screen
 
 * This is the option screen of the game.
+  + can adjust the graphic setting, control key, sound and gameplay.
 
 ![Option Screen](https://d2skuhm0vrry40.cloudfront.net/2018/articles/2018-03-13-16-07/pubg-graphics-settings-how-to-increase-fps-best-pubg-settings-5414-1520957227062.jpg/EG11/resize/1200x-1/pubg-graphics-settings-how-to-increase-fps-best-pubg-settings-5414-1520957227062.jpg)
 
@@ -32,9 +35,17 @@
 
 ![In-game Screen](https://www.pomu.com/files/game/img_mobile/14600/Battleship-War.jpg)
 
+1. Each player first need to place all the battleships(5 battleship) onto the field in the game.
+2. Next, the players will take turns to select the tiles that they want to hit.
+  * If the player hit the battleship, "hit the target" sound effect will be played.
+  * If the player do not hit the battleship, "missed" sound effect will be played. The tile will be placed with a '**X**' mark. 
+
+When the battleship is destroyed by player, the image of the battleship will change to the image of destroyed battleship.
+Players will continue to attack each other until one of the player has sunk all the opponent's battleships to win the game.
 
 
-## 5. Choosing BattleShips Screen
+
+## 5. Choosing BattleShip Screen
 
 * This is the battleships screen where the users can choose their own battleships which can be unlocked or upgrade the power of the battleship.
 
