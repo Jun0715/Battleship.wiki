@@ -64,7 +64,7 @@ Player can start game by click the **CAMPAIGN** button to choose the different m
 3. Button Click: [Click Here](https://www.youtube.com/watch?v=h6_8SlZZwvQ)
 4. Game BGM: Click Here
 5. Place the battleship: [Click Here](https://www.youtube.com/watch?v=90n5ZF7OKWY)
-6. Hit the target: [Click Here](https://www.youtube.com/watch?v=nnVhe8GjKqs)
+6. Hit the target: [Click Here](https://www.youtube.com/watch?v=FtanamDUdNA)
 7. Missed: [Click Here](https://www.youtube.com/watch?v=8xGmFxrHe4c) 
 8. Win: [Click Here](https://www.youtube.com/watch?v=uNwomOkKefM)
 9. Lose: [Click Here](https://www.youtube.com/watch?v=s5B188EFlvE)
