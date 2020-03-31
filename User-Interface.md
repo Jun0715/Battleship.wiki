@@ -18,7 +18,7 @@
 
 ![Main Menu Screen](https://imgur.com/hl93YOd.jpg)
 
-Player can start game by click the CAMPAIGN button to choose the different mode of the game in the main menu screen.
+Player can start game by click the **CAMPAIGN** button to choose the different mode of the game in the main menu screen.
 
 ## 3. Option Screen
 
@@ -37,11 +37,11 @@ Player can start game by click the CAMPAIGN button to choose the different mode 
 
 1. Each player first need to place all the battleships(5 battleship) onto the field in the game.
 2. Next, the players will take turns to select the tiles that they want to hit.
-  * If the player hit the battleship, "hit the target" sound effect will be played.
-  * If the player do not hit the battleship, "missed" sound effect will be played. The tile will be placed with a '**X**' mark. 
-
-When the battleship is destroyed by player, the image of the battleship will change to the image of destroyed battleship.
-Players will continue to attack each other until one of the player has sunk all the opponent's battleships to win the game.
+    + If the player hit the battleship, "hit the target" sound effect will be played.
+    + If the player do not hit the battleship, "missed" sound effect will be played.
+3. Tile will be placed with a '**X**' mark after the player select the tile whether the player hit or do not hit the battleship. 
+4. When the battleship is destroyed by player, the image of the battleship will change to the image of destroyed battleship.
+5. Players will continue to attack each other until one of the player has sunk all the opponent's battleships to win the game.
 
 
 
