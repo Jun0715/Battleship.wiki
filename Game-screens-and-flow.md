@@ -22,6 +22,8 @@ The game screens would look like this in the image above where there are two pla
 
 ![Closing Credits Screen](https://upload.wikimedia.org/wikipedia/commons/b/b0/Example_movie_end_credits.png)
 
+This is the closing credits screen after player successfully completed all the story modes in the campaign. Despite that, player can also navigate and press the "CREDITS" button in the main menu screen and it will guide them to the closing credits screen which it shows the director, editor, artists and also the soundtracks of the game etc.
+
 ## Flow
 
 ![Flow](https://user-images.githubusercontent.com/62086447/78003168-d70e7d00-736a-11ea-9aea-f52c6ca34df5.png)
