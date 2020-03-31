@@ -24,8 +24,9 @@ The game screens would look like this in the image above where there are two pla
 
 ## Flow
 
+![Flow](https://user-images.githubusercontent.com/62086447/78003168-d70e7d00-736a-11ea-9aea-f52c6ca34df5.png)
 
-
+This is the flow of the game as shown as the image above. It shows the interaction between the player and the game itself during different stages of the game.
 
 
 
