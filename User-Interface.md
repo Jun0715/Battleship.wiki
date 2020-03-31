@@ -33,7 +33,7 @@ Player can start game by click the **CAMPAIGN** button to choose the different m
 
 * This is the in-game screen of the game.
 
-![In-game Screen](https://www.technoreviews.com.ar/wp-content/uploads/2019/03/BATTLESHIP.png)
+![In-game Screen](http://img.bhs4.com/95/D/95D550FDD0C1DD4888B206C17857C36C26110B6B_lis.jpg)
 
 1. Each player need to place all the battleships(5 battleship) onto the field in the game.
 2. Next, the players will take turns to select the tiles that they want to hit.
