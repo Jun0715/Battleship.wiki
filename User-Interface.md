@@ -52,11 +52,24 @@ Player can start game by click the **CAMPAIGN** button to choose the different m
 
 
 
-## 6. Closing Credits Screen
+
+## 6. High Score Screen
+
+* This is the screen that record the top 10 score in the game.
+
+![High Score Screen](https://images.squarespace-cdn.com/content/v1/54355ffce4b01cad832b0ce7/1522769651063-9XP473DND33KFVY5S65F/ke17ZwdGBToddI8pDm48kIgTcW7SXY29h2gepkbWc4Z7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z5QPOohDIaIeljMHgDF5CVlOqpeNLcJ80NK65_fV7S1USWgIVvJHOyKaU-Lg1S3af151x13h-OpRsA3s8wPrb_23WUfc_ZsVm9Mi1E6FasEnQ/Screen+Shot+2018-04-03+at+11.20.02+AM.png?format=750w)
+
+
+
+
+## 7. Closing Credits Screen
 
 * This is the closing credit screen when the user has successfully completed the story mode of the game.
 
 ![Closing Credits Screen](https://upload.wikimedia.org/wikipedia/commons/b/b0/Example_movie_end_credits.png)
+
+
+
 
 ## Sound Effect
 1. Splash Screen: [Click Here](https://www.youtube.com/watch?v=SmT5fK3MZ7M)
