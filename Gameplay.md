@@ -25,4 +25,4 @@ In this game, there have 5 different type of ship that provide to player to choo
 # 4. Player Instruction
 At the beginning of the round, Each player need to place their own ship within the battlefield. The ship only can be fill with horizontal or vertical and oblique is not allowed. 
 # 5. Attack Rule
-The attack mode is by round. each player having chance to choose the field that the opponent's ship will there possible. if the player choose the field that having opponent's ship, the player will having 1 chance to attack again till missing fire. Once one side all the ship have taked down on the battlefield, the remained ship side's will win the game.
+The attack mode is by round. Each player having chance to choose the field that the opponent's ship will there possible. if the player choose the field that having opponent's ship, the player will having 1 chance to attack again till missing fire. Once one side all the ship have taked down on the battlefield, the remained ship side's will win the game.
