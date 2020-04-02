@@ -16,7 +16,7 @@ This image above shows that the player will be directed to the main menu screen 
 
 #
 
-## Game Screens
+## In-Game Screen
 
 ![In-game Screen](https://www.pomu.com/files/game/img_mobile/14600/Battleship-War.jpg) 
 
